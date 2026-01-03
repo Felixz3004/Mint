@@ -1,0 +1,70 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffe3e3, #ffc0cb);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.card {
+  background: #fff0f5;
+  padding: 30px;
+  border-radius: 20px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(255, 192, 203, 0.5);
+}
+
+h1 {
+  margin-bottom: 15px;
+  color: #ff69b4;
+}
+
+#question {
+  margin: 20px 0;
+  font-size: 19px;
+  color: #c71585;
+}
+
+.choices button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: #ffb6c1;
+  color: #800040;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.choices button:hover {
+  background: #ff69b4;
+  color: #fff;
+}
+
+.next {
+  margin-top: 18px;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  background: #ff69b4;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.next:hover {
+  background: #ff1493;
+}
+
+#result {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #c71585;
+}
